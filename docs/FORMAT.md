@@ -235,3 +235,16 @@ The part of the geometry that never changes, for use without the clouds. For eac
 ## 8. Viewing
 
 Open the file in [Foxglove](https://foxglove.dev) and import the layout that comes with the data, `aero_umi_layout.json`. It shows the cameras, touch, the 3D scene, and motion. It turns the right wrist picture by 180° for display, so both hands read the same way.
+
+## 9. Versions
+
+Every recording carries its format version: in the metadata record `dataset`, as `format_version`, and at the top of `calibration.yaml`. The version goes up whenever the layout of the file or the way its values are produced changes. The first number changes when code that reads the older files would no longer work.
+
+| Version | Date | What is new |
+|---|---|---|
+| 1.1 | 2026-12-22 | A 6D pose for every taxel and for every finger's resultant force |
+
+```python
+with open("recording.mcap", "rb") as f:
+    version = next(m.metadata["format_version"] for m in make_reader(f).iter_metadata() if m.name == "dataset")
+```

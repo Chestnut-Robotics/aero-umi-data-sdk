@@ -2,10 +2,11 @@
 import sys
 
 import _path  # noqa: F401
-from umi_data import FINGERS, SIDES, Recording
+from umi_data import FINGERS, SIDES, Recording, __version__
 
 rec = Recording(sys.argv[1])
 print(f"Task      {rec.scene['description']}")
+print(f"Format    {rec.format_version} (read with umi_data {__version__})")
 print(f"Duration  {rec.duration:.1f} s")
 print("\nTopics")
 for topic, count in rec.topics.items():

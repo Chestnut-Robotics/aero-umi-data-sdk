@@ -115,6 +115,10 @@ Both hands have the same 15 joints and nearly the same size, so the recorded ang
 
 The full format is in [docs/FORMAT.md](docs/FORMAT.md).
 
+## Versions
+
+Every recording carries its format version: `rec.format_version`, also printed by `examples/summary.py`. The SDK has its own version, `umi_data.__version__`, whose first two numbers are the newest format it reads. **SDK 1.1.0 reads format 1.1.** It warns at a newer format and stops at one it cannot read. What changed is in [CHANGELOG.md](CHANGELOG.md).
+
 ## License
 
 - Code: [Apache License 2.0](LICENSE).

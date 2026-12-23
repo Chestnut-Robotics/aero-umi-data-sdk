@@ -3,6 +3,7 @@
     python examples/to_numpy.py recording.mcap [--hz 30] [-o recording.npz]
 
 Each output row holds, for every stream, the sample nearest in time. Streams that a recording lacks are left out.
+  format_version, sdk_version              of the recording, and of umi_data.py
   t                          (T,)          seconds from the start
   head_tracker, {side}_hand_base_link, {camera}   (T, 4, 4)  poses in the world
   {side}_joints              (T, 15)       radians; names in joint_names
@@ -15,7 +16,7 @@ from pathlib import Path
 
 import _path  # noqa: F401
 import numpy as np
-from umi_data import FINGERS, PADS, POSE_TOPICS, SIDES, Recording, nearest, vectors
+from umi_data import FINGERS, PADS, POSE_TOPICS, SIDES, Recording, __version__, nearest, vectors
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("recording")
@@ -25,7 +26,7 @@ args = ap.parse_args()
 
 rec = Recording(args.recording)
 t = rec.ticks(args.hz)
-out = {"t": (t - rec.start) / 1e9}
+out = {"format_version": rec.format_version, "sdk_version": __version__, "t": (t - rec.start) / 1e9}
 
 for frame in POSE_TOPICS:
     times, T = rec.pose(frame)

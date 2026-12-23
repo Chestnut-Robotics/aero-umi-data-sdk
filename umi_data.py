@@ -8,6 +8,7 @@
 Times are int64 nanoseconds on one clock. T_A__B is the pose of frame B in frame A: p_A = T_A__B @ p_B.
 """
 import json
+import warnings
 from dataclasses import dataclass
 
 import av
@@ -17,6 +18,8 @@ from mcap.reader import make_reader
 from mcap_protobuf.decoder import DecoderFactory
 from scipy.spatial.transform import Rotation
 
+__version__ = "1.1.0"                                       # the first two numbers are the newest format it reads
+FORMATS = ("1.1",)                                          # recording formats it reads, oldest first
 SIDES = ("left", "right")
 FINGERS = ("thumb", "index", "middle", "ring", "pinky")
 PADS = (*FINGERS, "palm")
@@ -55,6 +58,9 @@ class Recording:
             reader = make_reader(f)
             summary = reader.get_summary()
             files = {a.name: a.data for a in reader.iter_attachments()}
+            metadata = {m.name: m.metadata for m in reader.iter_metadata()}
+        self.format_version = metadata.get("dataset", {}).get("format_version", "unknown")      # for example "1.1"
+        _check_format(self.path, self.format_version)
         stats = summary.statistics
         self.start, self.end = stats.message_start_time, stats.message_end_time
         self.topics = {c.topic: stats.channel_message_counts.get(i, 0) for i, c in sorted(summary.channels.items(), key=lambda x: x[1].topic)}
@@ -146,6 +152,19 @@ class Recording:
             times.append(time)
             yield from images(packet)
         yield from images(None)
+
+
+def _check_format(path, version):
+    """Stop at a format this reader does not know; warn at a newer one that it can still read."""
+    try:
+        major, minor = map(int, version.split("."))
+    except ValueError:
+        major, minor = 0, 0
+    (oldest_major, oldest_minor), (_, newest_minor) = (tuple(map(int, v.split("."))) for v in (FORMATS[0], FORMATS[-1]))
+    if major != oldest_major or minor < oldest_minor:
+        raise ValueError(f"{path}: format {version}, but umi_data {__version__} reads format {' and '.join(FORMATS)}")
+    if minor > newest_minor:
+        warnings.warn(f"{path}: format {version} is newer than umi_data {__version__}. Update the SDK to read all of it.", stacklevel=3)
 
 
 def matrices(a):

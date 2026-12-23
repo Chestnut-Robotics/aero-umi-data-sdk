@@ -12,15 +12,17 @@ Every row is one tick of a clock at --fps; each stream gives the sample nearest 
   observation.tactile.{side}.palm        (taxels, 1)  pressure
   observation.images.{head_left, head_right, wrist_left, wrist_right}     video, as captured
 The task is the description of the recording. Quaternions keep their sign from one row to the next.
+aero_umi_versions.json, in the dataset folder, has the format version of every recording and the version of umi_data.py.
 """
 import argparse
+import json
 from pathlib import Path
 
 import _path  # noqa: F401
 import numpy as np
 from lerobot.datasets.lerobot_dataset import LeRobotDataset
 from scipy.spatial.transform import Rotation
-from umi_data import FINGERS, PADS, SIDES, Recording, nearest, vectors
+from umi_data import FINGERS, PADS, SIDES, Recording, __version__, nearest, vectors
 
 CAMERAS = {"head_left": "head_camera_left_optical", "head_right": "head_camera_right_optical",
            "wrist_left": "left_wrist_camera_optical", "wrist_right": "right_wrist_camera_optical"}
@@ -82,9 +84,10 @@ if __name__ == "__main__":
     ap.add_argument("--size", type=int, nargs=2, default=(640, 360), metavar=("WIDTH", "HEIGHT"))
     args = ap.parse_args()
 
-    dataset = None
+    dataset, versions = None, {}
     for path in args.recordings:
         rec = Recording(path)
+        versions[Path(path).name] = rec.format_version
         t = rec.ticks(args.fps)
         values = numbers(rec, t)
         if dataset is None:
@@ -98,4 +101,5 @@ if __name__ == "__main__":
         dataset.save_episode()
         print(f"{Path(path).name}: {len(t)} rows")
     dataset.finalize()
+    (Path(args.out) / "aero_umi_versions.json").write_text(json.dumps({"sdk_version": __version__, "format_version": versions}, indent=2) + "\n")
     print(args.out)
