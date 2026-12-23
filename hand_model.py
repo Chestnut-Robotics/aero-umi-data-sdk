@@ -11,7 +11,13 @@ The robot hand has the same 15 joints, so recorded angles drive it as they are, 
     poses = robot.poses(names, robot.limit(names, q))
 
 The models are assets/{umi,aero_hand}/{side}/hand.urdf. Any URDF tool can read them: the joints have the names used in the recordings.
+
+Both hands carry the same tactile pads. The taxels are kept apart from the URDFs, in assets/taxels.json, and load on request:
+
+    hand = Hand("right", taxels=True)
+    taxels = hand.taxel_poses(hand.poses(names, q))    # {pad: (N, taxels, 4, 4)} in right_hand_base_link
 """
+import json
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -25,7 +31,7 @@ DIP = [0, 0.1512, 0.3144, 0.4778, 0.6343, 0.7807, 0.9158, 1.0396, 1.1528, 1.2558
 
 
 class Hand:
-    def __init__(self, side, model="umi"):
+    def __init__(self, side, model="umi", taxels=False):
         folder = ASSETS / model / side
         root = ET.parse(folder / "hand.urdf").getroot()
         self.side, self.base = side, f"{side}_hand_base_link"
@@ -36,6 +42,7 @@ class Hand:
             mesh = link.find("visual/geometry/mesh")
             if mesh is not None:
                 self.meshes[link.get("name")] = _stl(folder / mesh.get("filename"))
+        self.taxels = load_taxels(side) if taxels else {}           # {pad: (taxels, 4, 4)} in the pad frame
 
     def poses(self, names, q):
         """Pose of every link in the hand base, (N, 4, 4) each, for joint angles q (N, 15) in the order of names."""
@@ -51,6 +58,10 @@ class Hand:
             out[child] = T
         return out
 
+    def taxel_poses(self, poses):
+        """Pose of every taxel in the hand base, {pad: (N, taxels, 4, 4)}, from the link poses of poses()."""
+        return {pad: poses[f"{self.side}_{pad}_pad_link"][:, None] @ T for pad, T in self.taxels.items()}
+
     def limit(self, names, q):
         """Joint angles q (N, 15) kept within the joint limits of this hand."""
         low, high = np.array([self.limits[n] for n in names]).T
@@ -63,6 +74,18 @@ class Hand:
             links = [child for _, _, child, *_ in self.joints if child.startswith(f"{self.side}_{finger}_") and "proximal" not in child]
             lines[finger] = np.stack([poses[link][:, :3, 3] for link in (self.base, *links)], 1)
         return lines
+
+
+def load_taxels(side):
+    """The taxels of one hand from assets/taxels.json: {pad: (taxels, 4, 4)}, each taxel's pose in its pad frame."""
+    pads = json.loads((ASSETS / "taxels.json").read_text())[side]["pads"]
+    out = {}
+    for pad, p in pads.items():
+        T = np.tile(np.eye(4), (len(p["position"]), 1, 1))
+        T[:, :3, :3] = Rotation.from_quat(p["orientation"]).as_matrix()
+        T[:, :3, 3] = p["position"]
+        out[pad] = T
+    return out
 
 
 def _joint(j):
