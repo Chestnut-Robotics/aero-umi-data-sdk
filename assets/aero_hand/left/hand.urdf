@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <robot name="aero_hand_left">
   <!-- Aero Hand, the robot hand with the same 15 joints as the Aero UMI, for viewing. Metres, radians. Joint names are those in
-       /hand/left/joint_states. *_tip_link is a fingertip. The shapes are simplified. -->
+       /hand/left/joint_states. *_pad_link is the center of a tactile pad and *_tip_link a fingertip. The shapes are simplified. -->
   <link name="left_hand_base_link">
     <visual>
       <geometry><mesh filename="meshes/palm.stl"/></geometry>
@@ -116,6 +116,12 @@
       <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
     </visual>
   </link>
+  <link name="left_thumb_pad_link"/>
+  <link name="left_index_pad_link"/>
+  <link name="left_middle_pad_link"/>
+  <link name="left_ring_pad_link"/>
+  <link name="left_pinky_pad_link"/>
+  <link name="left_palm_pad_link"/>
   <link name="left_thumb_tip_link"/>
   <link name="left_pinky_tip_link"/>
   <link name="left_index_tip_link"/>
@@ -274,5 +280,35 @@
     <parent link="left_ring_distal_link"/>
     <child link="left_ring_tip_link"/>
     <origin xyz="-0.0001166916 -0.01031273 0.01080021" rpy="-0.01745329 0 0"/>
+  </joint>
+  <joint name="thumb_pad" type="fixed">
+    <parent link="left_thumb_distal_link"/>
+    <child link="left_thumb_pad_link"/>
+    <origin xyz="-0.02331233 -0.00213292 0.005966147" rpy="-0.5343197 -0.1643212 1.576526"/>
+  </joint>
+  <joint name="index_pad" type="fixed">
+    <parent link="left_index_distal_link"/>
+    <child link="left_index_pad_link"/>
+    <origin xyz="-3.145151e-06 -0.0104715 0.01529569" rpy="1.467743 -0.0003099259 -0.008406987"/>
+  </joint>
+  <joint name="middle_pad" type="fixed">
+    <parent link="left_middle_distal_link"/>
+    <child link="left_middle_pad_link"/>
+    <origin xyz="-3.778338e-06 -0.0104223 0.01528653" rpy="1.489072 -0.0002574874 -0.01003151"/>
+  </joint>
+  <joint name="ring_pad" type="fixed">
+    <parent link="left_ring_distal_link"/>
+    <child link="left_ring_pad_link"/>
+    <origin xyz="-5.660321e-06 -0.01049052 0.01529146" rpy="1.479472 -0.0004756898 -0.01485947"/>
+  </joint>
+  <joint name="pinky_pad" type="fixed">
+    <parent link="left_pinky_middle_link"/>
+    <child link="left_pinky_pad_link"/>
+    <origin xyz="-2.458374e-06 -0.01190482 0.02091693" rpy="1.485316 -0.0001843873 -0.006398514"/>
+  </joint>
+  <joint name="palm_pad" type="fixed">
+    <parent link="left_hand_base_link"/>
+    <child link="left_palm_pad_link"/>
+    <origin xyz="0.01510676 -0.02223865 0.0602858" rpy="1.577888 -0.0001417553 -0.001189007"/>
   </joint>
 </robot>

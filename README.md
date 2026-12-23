@@ -25,6 +25,7 @@ python examples/summary.py recording.mcap
 | `examples/to_numpy.py` | Puts every stream on one clock and saves it as `.npz` for training code |
 | `examples/to_lerobot.py` | Turns recordings into a [LeRobot](https://github.com/huggingface/lerobot) dataset, one episode each. Needs `pip install "lerobot[dataset]"` |
 | `examples/labels.py` | Prints the labelled subtasks and actions with their times |
+| `examples/add_taxels.py` | Writes a copy of a hand URDF with every taxel as a link |
 
 ![One moment of touch](docs/images/tactile.png)
 
@@ -104,6 +105,19 @@ tips = robot.poses(names, target)["right_index_tip_link"]
 ```
 
 Both hands have the same 15 joints and nearly the same size, so the recorded angles drive the Aero Hand directly.
+
+Both hands also carry the same tactile pads. Each pad hangs on a frame `{side}_{pad}_pad_link` in both URDFs, and the taxels on it are kept in one file, [`assets/taxels.json`](assets/taxels.json), the same as `tactile_layout.json` inside each recording. Load them only when you need them:
+
+```python
+umi = Hand("right", taxels=True)
+taxels = umi.taxel_poses(umi.poses(names, q))                   # {pad: (N, taxels, 4, 4)} in the hand base
+```
+
+For a URDF tool that should show the taxels, write a copy of a hand with one fixed link per taxel:
+
+```sh
+python examples/add_taxels.py right --model aero_hand          # -> assets/aero_hand/right/hand_with_taxels.urdf
+```
 
 ## Good to know
 
