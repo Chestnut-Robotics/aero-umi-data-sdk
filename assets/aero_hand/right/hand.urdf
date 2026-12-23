@@ -1,0 +1,278 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="aero_hand_right">
+  <!-- Aero Hand, the robot hand with the same 15 joints as the Aero UMI, for viewing. Metres, radians. Joint names are those in
+       /hand/right/joint_states. *_tip_link is a fingertip. The shapes are simplified. -->
+  <link name="right_hand_base_link">
+    <visual>
+      <geometry><mesh filename="meshes/palm.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_thumb_metacarpal_link">
+    <visual>
+      <geometry><mesh filename="meshes/thumb_metacarpal.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_thumb_proximal_link">
+    <visual>
+      <geometry><mesh filename="meshes/thumb_proximal.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_thumb_distal_link">
+    <visual>
+      <geometry><mesh filename="meshes/thumb_distal.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_index_proximal_link">
+    <visual>
+      <geometry><mesh filename="meshes/index_proximal.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_index_knuckle_link">
+    <visual>
+      <geometry><mesh filename="meshes/index_knuckle.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_index_middle_link">
+    <visual>
+      <geometry><mesh filename="meshes/index_middle.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_index_distal_link">
+    <visual>
+      <geometry><mesh filename="meshes/index_distal.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_middle_proximal_link">
+    <visual>
+      <geometry><mesh filename="meshes/middle_proximal.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_middle_knuckle_link">
+    <visual>
+      <geometry><mesh filename="meshes/middle_knuckle.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_middle_middle_link">
+    <visual>
+      <geometry><mesh filename="meshes/middle_middle.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_middle_distal_link">
+    <visual>
+      <geometry><mesh filename="meshes/middle_distal.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_ring_proximal_link">
+    <visual>
+      <geometry><mesh filename="meshes/ring_proximal.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_ring_knuckle_link">
+    <visual>
+      <geometry><mesh filename="meshes/ring_knuckle.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_ring_middle_link">
+    <visual>
+      <geometry><mesh filename="meshes/ring_middle.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_ring_distal_link">
+    <visual>
+      <geometry><mesh filename="meshes/ring_distal.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_pinky_proximal_link">
+    <visual>
+      <geometry><mesh filename="meshes/pinky_proximal.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_pinky_knuckle_link">
+    <visual>
+      <geometry><mesh filename="meshes/pinky_knuckle.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_pinky_middle_link">
+    <visual>
+      <geometry><mesh filename="meshes/pinky_middle.stl"/></geometry>
+      <material name="shell"><color rgba="0.82 0.84 0.88 1"/></material>
+    </visual>
+  </link>
+  <link name="right_thumb_tip_link"/>
+  <link name="right_pinky_tip_link"/>
+  <link name="right_index_tip_link"/>
+  <link name="right_middle_tip_link"/>
+  <link name="right_ring_tip_link"/>
+  <joint name="thumb_cmc_abd" type="revolute">
+    <parent link="right_hand_base_link"/>
+    <child link="right_thumb_metacarpal_link"/>
+    <origin xyz="0.02971039 -0.005328128 0.02998323" rpy="0 0 0"/>
+    <axis xyz="0.4514502 -0.1158336 -0.8847459"/>
+    <limit lower="0" upper="1.571" effort="0" velocity="0"/>
+  </joint>
+  <joint name="index_cmc_flex" type="revolute">
+    <parent link="right_hand_base_link"/>
+    <child link="right_index_knuckle_link"/>
+    <origin xyz="0.0339 -0.0044 0.098" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.175" upper="1.571" effort="0" velocity="0"/>
+  </joint>
+  <joint name="middle_cmc_flex" type="revolute">
+    <parent link="right_hand_base_link"/>
+    <child link="right_middle_knuckle_link"/>
+    <origin xyz="0.011 -0.0044 0.1051" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.175" upper="1.571" effort="0" velocity="0"/>
+  </joint>
+  <joint name="ring_cmc_flex" type="revolute">
+    <parent link="right_hand_base_link"/>
+    <child link="right_ring_knuckle_link"/>
+    <origin xyz="-0.0119 -0.0044 0.098" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.175" upper="1.571" effort="0" velocity="0"/>
+  </joint>
+  <joint name="pinky_cmc_flex" type="revolute">
+    <parent link="right_hand_base_link"/>
+    <child link="right_pinky_knuckle_link"/>
+    <origin xyz="-0.0348 -0.0044 0.0841" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="-0.175" upper="1.571" effort="0" velocity="0"/>
+  </joint>
+  <joint name="thumb_cmc_flex" type="revolute">
+    <parent link="right_thumb_metacarpal_link"/>
+    <child link="right_thumb_proximal_link"/>
+    <origin xyz="0.006628154 -0.0005912238 0.003459485" rpy="0 0 0"/>
+    <axis xyz="-0.004068991 -0.9869662 -0.160876"/>
+    <limit lower="0" upper="1.135" effort="0" velocity="0"/>
+  </joint>
+  <joint name="index_cmc_abd" type="revolute">
+    <parent link="right_index_knuckle_link"/>
+    <child link="right_index_proximal_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.436" upper="0.436" effort="0" velocity="0"/>
+  </joint>
+  <joint name="middle_cmc_abd" type="revolute">
+    <parent link="right_middle_knuckle_link"/>
+    <child link="right_middle_proximal_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.436" upper="0.436" effort="0" velocity="0"/>
+  </joint>
+  <joint name="ring_cmc_abd" type="revolute">
+    <parent link="right_ring_knuckle_link"/>
+    <child link="right_ring_proximal_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.436" upper="0.436" effort="0" velocity="0"/>
+  </joint>
+  <joint name="pinky_cmc_abd" type="revolute">
+    <parent link="right_pinky_knuckle_link"/>
+    <child link="right_pinky_proximal_link"/>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <axis xyz="0 1 0"/>
+    <limit lower="-0.436" upper="0.436" effort="0" velocity="0"/>
+  </joint>
+  <joint name="thumb_ip" type="revolute">
+    <parent link="right_thumb_proximal_link"/>
+    <child link="right_thumb_distal_link"/>
+    <origin xyz="0.06111801 -0.003804904 0.02179706" rpy="0 0 0"/>
+    <axis xyz="-0.004068991 -0.9869662 -0.160876"/>
+    <limit lower="0" upper="2.444" effort="0" velocity="0"/>
+  </joint>
+  <joint name="index_ip" type="revolute">
+    <parent link="right_index_proximal_link"/>
+    <child link="right_index_middle_link"/>
+    <origin xyz="0 -0.004 0.04" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="0" upper="1.746" effort="0" velocity="0"/>
+  </joint>
+  <joint name="middle_ip" type="revolute">
+    <parent link="right_middle_proximal_link"/>
+    <child link="right_middle_middle_link"/>
+    <origin xyz="0 -0.004 0.044" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="0" upper="1.746" effort="0" velocity="0"/>
+  </joint>
+  <joint name="ring_ip" type="revolute">
+    <parent link="right_ring_proximal_link"/>
+    <child link="right_ring_middle_link"/>
+    <origin xyz="0 -0.004 0.04" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="0" upper="1.746" effort="0" velocity="0"/>
+  </joint>
+  <joint name="pinky_ip" type="revolute">
+    <parent link="right_pinky_proximal_link"/>
+    <child link="right_pinky_middle_link"/>
+    <origin xyz="0 -0.001853234 0.04" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="0" upper="1.571" effort="0" velocity="0"/>
+  </joint>
+  <joint name="thumb_tip" type="fixed">
+    <parent link="right_thumb_distal_link"/>
+    <child link="right_thumb_tip_link"/>
+    <origin xyz="0.01996869 -0.002459801 0.007620827" rpy="-2.114247 0.1615781 -1.574919"/>
+  </joint>
+  <joint name="index_dip" type="revolute">
+    <parent link="right_index_middle_link"/>
+    <child link="right_index_distal_link"/>
+    <origin xyz="0 0.001172855 0.02196871" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="0" upper="1.3201" effort="0" velocity="0"/>
+    <mimic joint="index_ip" multiplier="0.756088"/>
+  </joint>
+  <joint name="middle_dip" type="revolute">
+    <parent link="right_middle_middle_link"/>
+    <child link="right_middle_distal_link"/>
+    <origin xyz="0 0.001172855 0.02196871" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="0" upper="1.3201" effort="0" velocity="0"/>
+    <mimic joint="middle_ip" multiplier="0.756088"/>
+  </joint>
+  <joint name="ring_dip" type="revolute">
+    <parent link="right_ring_middle_link"/>
+    <child link="right_ring_distal_link"/>
+    <origin xyz="0 0.001172855 0.02196871" rpy="0 0 0"/>
+    <axis xyz="1 0 0"/>
+    <limit lower="0" upper="1.3201" effort="0" velocity="0"/>
+    <mimic joint="ring_ip" multiplier="0.756088"/>
+  </joint>
+  <joint name="pinky_tip" type="fixed">
+    <parent link="right_pinky_middle_link"/>
+    <child link="right_pinky_tip_link"/>
+    <origin xyz="0.0001166916 -0.01178976 0.01642959" rpy="-0.01745329 0 0"/>
+  </joint>
+  <joint name="index_tip" type="fixed">
+    <parent link="right_index_distal_link"/>
+    <child link="right_index_tip_link"/>
+    <origin xyz="0.0001166916 -0.01031273 0.01080021" rpy="-0.01745329 0 0"/>
+  </joint>
+  <joint name="middle_tip" type="fixed">
+    <parent link="right_middle_distal_link"/>
+    <child link="right_middle_tip_link"/>
+    <origin xyz="0.0001166916 -0.01031273 0.01080021" rpy="-0.01745329 0 0"/>
+  </joint>
+  <joint name="ring_tip" type="fixed">
+    <parent link="right_ring_distal_link"/>
+    <child link="right_ring_tip_link"/>
+    <origin xyz="0.0001166916 -0.01031273 0.01080021" rpy="-0.01745329 0 0"/>
+  </joint>
+</robot>
