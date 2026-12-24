@@ -166,5 +166,3 @@ If you use this data, please cite it as:
   url    = {https://github.com/Chestnut-Robotics/aero-umi-data-sdk}
 }
 ```
-
-The tasks come from ContactBench (https://jingyi-xiang.github.io/contactbench/); please cite it as well when you use them.
