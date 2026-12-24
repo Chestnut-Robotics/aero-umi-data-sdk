@@ -67,14 +67,6 @@ class Hand:
         low, high = np.array([self.limits[n] for n in names]).T
         return np.clip(q, low, high)
 
-    def bones(self, poses):
-        """Lines from the wrist through the joints of each finger to its pad: {finger: (N, points, 3)} in the hand base."""
-        lines = {}
-        for finger in ("index", "middle", "ring", "pinky"):
-            links = [child for _, _, child, *_ in self.joints if child.startswith(f"{self.side}_{finger}_") and "proximal" not in child]
-            lines[finger] = np.stack([poses[link][:, :3, 3] for link in (self.base, *links)], 1)
-        return lines
-
 
 def load_taxels(side):
     """The taxels of one hand from assets/taxels.json: {pad: (taxels, 4, 4)}, each taxel's pose in its pad frame."""

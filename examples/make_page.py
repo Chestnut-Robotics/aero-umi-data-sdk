@@ -29,7 +29,7 @@ PAGE = """<!doctype html>
   select {{ font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fff; max-width: min(640px, 100%) }}
   select:focus-visible {{ outline: 2px solid var(--mark) }}
   .key {{ display: flex; gap: 6px; align-items: center; color: var(--soft); margin-left: auto }}
-  .bar {{ width: 72px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, #5d6a80, #f2a100, #e02020) }}
+  .bar {{ width: 72px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, #ffb02e, #ff5a1f, #fff2c4) }}
   main {{ position: relative; min-height: 0; overflow: hidden }}
   #player {{ height: 100% }}
   #player canvas {{ display: block }}

@@ -2,7 +2,7 @@
 
 Read, plot and play Aero UMI recordings: human hands doing dexterous tasks, with four cameras, head and hand motion, finger joints and touch on one clock. One recording is one [MCAP](https://mcap.dev) file.
 
-![Recorded hands with touch, the same motion on the Aero Hand, and the palm side of each hand](docs/images/hands.png)
+![The head camera and the Aero Hands moving as recorded, and a still pair of Aero UMI lit by the touch](docs/images/hands.png)
 
 ## Get the data
 
@@ -18,7 +18,7 @@ python examples/summary.py recording.mcap
 | Example | What it does |
 |---|---|
 | `examples/summary.py` | Prints the task, topics, rates and cameras |
-| `examples/view.py` | Plays the recording in 3D with [Rerun](https://rerun.io): both hands with touch, the same motion on the Aero Hand, the cameras and the forces |
+| `examples/view.py` | Plays the recording in 3D with [Rerun](https://rerun.io): the head camera and the Aero Hands moving as recorded, with fingers, touch and a trail of their path; a still pair of Aero UMI lit by the touch, with an arrow for each finger's force; the cameras and finger forces |
 | `examples/make_page.py` | Makes a web page with the same 3D view, to open or share with nothing to install |
 | `examples/plot_tactile.py` | Draws one moment: the wrist cameras, and every pad as an image with shear arrows |
 | `examples/contacts.py` | Lists every contact: which finger, from when to when, and the strongest press |
@@ -38,7 +38,7 @@ python -m http.server 8000 --directory page        # then open http://localhost:
 
 Choose a recording at the top, drag the timeline, and turn the hands with the mouse. The folder `page` is static, so any web host can serve it. The player is loaded from unpkg.com; add `--player` to serve it from the page itself.
 
-![The web page](docs/images/page.jpg)
+![The viewer, the same in Rerun and on the web page: cameras and finger forces, the moving head camera and Aero Hands, and the still Aero UMI](docs/images/page.jpg)
 
 ## Look at it in Foxglove
 

@@ -232,6 +232,8 @@ with open("recording.mcap", "rb") as f:
 
 The part of the geometry that never changes, for use without the clouds. For each pad: `rows`, `cols`, and per taxel `row`, `col`, `position` (m) and `orientation` (`[x, y, z, w]`) in the pad's frame, whose origin is the pad's center. The pose of that frame in the hand base is what `force/{finger}/point` carries.
 
+The same layout ships with the SDK as `assets/taxels.json`, where each pad hangs on the frame `{side}_{pad}_pad_link` of the Aero UMI and Aero Hand URDFs.
+
 ## 8. Viewing
 
 Open the file in [Foxglove](https://foxglove.dev) and import the layout that comes with the data, `aero_umi_layout.json`. It shows the cameras, touch, the 3D scene, and motion. It turns the right wrist picture by 180° for display, so both hands read the same way.
