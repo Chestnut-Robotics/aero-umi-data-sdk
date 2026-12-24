@@ -2,6 +2,17 @@
 
 Read, plot and play Aero UMI recordings: human hands doing dexterous tasks, with four cameras, head and hand motion, finger joints and touch on one clock. One recording is one [MCAP](https://mcap.dev) file.
 
+## The hardware: Aero
+
+The recordings were captured with Aero, Chestnut Robotics' platform for learning dexterous manipulation from people. Aero pairs two devices that were designed together:
+
+- **Aero UMI** is the wearable capture device, one on each hand. It measures the 15 finger joints and carries six touch pads, one on each fingertip and one on the palm, with about 500 sensing points per hand. Its wrist camera and tracker record the hand's view and its 6D pose.
+- **Aero Hand** is our five-finger robot hand. It has the same 15 active joints as Aero UMI, and the same touch pads in the same places, so the recorded motion and touch carry over to the robot joint for joint.
+
+In these recordings the demonstrator also wears a head unit with a stereo camera pair and a tracker. Every device runs on one shared clock.
+
+Learn more on the [Aero project page](https://chestnut-robotics.github.io/aero-system/).
+
 ![The head camera and the Aero Hands moving as recorded, and a still pair of Aero UMI lit by the touch](docs/images/hands.png)
 
 ## Get the data
