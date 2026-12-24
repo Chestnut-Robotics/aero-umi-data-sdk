@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.mcap
+*.npz
+*.rrd
+assets/*/*/hand_with_taxels.urdf

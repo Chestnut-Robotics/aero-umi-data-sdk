@@ -1,0 +1,2386 @@
+{
+  "configById": {
+    "Image!allhl": {
+      "foxglovePanelTitle": "Head camera, left",
+      "imageMode": {
+        "imageTopic": "/head/camera_left/image",
+        "rotation": 0
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!allhr": {
+      "foxglovePanelTitle": "Head camera, right",
+      "imageMode": {
+        "imageTopic": "/head/camera_right/image",
+        "rotation": 0
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!allwl": {
+      "foxglovePanelTitle": "Left wrist camera",
+      "imageMode": {
+        "imageTopic": "/hand/left/wrist_camera/image",
+        "rotation": 0
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!allwr": {
+      "foxglovePanelTitle": "Right wrist camera (turned 180°)",
+      "imageMode": {
+        "imageTopic": "/hand/right/wrist_camera/image",
+        "rotation": 180
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "StateTransitions!statusright": {
+      "foxglovePanelTitle": "Right hand: contact over the recording",
+      "isSynced": true,
+      "showPoints": false,
+      "timeWindowMode": "automatic",
+      "showLegend": true,
+      "legendDisplay": "left",
+      "paths": [
+        {
+          "value": "/foxglove_script/right_status.thumb_taxels",
+          "label": "Thumb",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        },
+        {
+          "value": "/foxglove_script/right_status.index_taxels",
+          "label": "Index",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        },
+        {
+          "value": "/foxglove_script/right_status.middle_taxels",
+          "label": "Middle",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        },
+        {
+          "value": "/foxglove_script/right_status.ring_taxels",
+          "label": "Ring",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        },
+        {
+          "value": "/foxglove_script/right_status.pinky_taxels",
+          "label": "Pinky",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        },
+        {
+          "value": "/foxglove_script/right_status.palm_taxels",
+          "label": "Palm",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "StateTransitions!statusleft": {
+      "foxglovePanelTitle": "Left hand: contact over the recording",
+      "isSynced": true,
+      "showPoints": false,
+      "timeWindowMode": "automatic",
+      "showLegend": true,
+      "legendDisplay": "left",
+      "paths": [
+        {
+          "value": "/foxglove_script/left_status.thumb_taxels",
+          "label": "Thumb",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        },
+        {
+          "value": "/foxglove_script/left_status.index_taxels",
+          "label": "Index",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        },
+        {
+          "value": "/foxglove_script/left_status.middle_taxels",
+          "label": "Middle",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        },
+        {
+          "value": "/foxglove_script/left_status.ring_taxels",
+          "label": "Ring",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        },
+        {
+          "value": "/foxglove_script/left_status.pinky_taxels",
+          "label": "Pinky",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        },
+        {
+          "value": "/foxglove_script/left_status.palm_taxels",
+          "label": "Palm",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "pressed",
+                "label": "contact",
+                "color": "#2ca02c"
+              },
+              {
+                "value": "idle",
+                "label": "no contact",
+                "color": "#5b6475"
+              },
+              {
+                "value": "none",
+                "label": "no data",
+                "color": "#b000b0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "Markdown!guide": {
+      "foxglovePanelTitle": "How to read this layout",
+      "renderMode": "static",
+      "markdown": "### Aero UMI recording\n\n**Overview**: the four cameras, the scene in 3D, and bars that show when each finger touches something. Click a bar to jump there.\n\n**Cameras**: the four pictures, larger.\n\n**Touch**: every taxel as one cell, from grey to red as it is pressed harder. Top row: thumb, index, middle, ring, pinky; below: the palm. White arrows show the shear force on a pressed taxel: right is +fx, up is +fy towards the fingertip, longer is stronger. The curves are the resultant force of each finger.\n\n**Touch maps**: all three components of every taxel. Large map: fz of the fingers and pressure of the palm, from grey to red. Small maps: fx and fy of the fingers; orange is positive, blue is negative. +fx is right, +fy is towards the fingertip. The palm measures pressure only.\n\n**Touch curves**: for each finger, the resultant force fx, fy and fz; for each finger and the palm, the highest reading of any taxel and the number of pressed taxels; and the sum over the palm.\n\n**3D**: the head, both hands, the cameras and every taxel in one world frame. Taxels turn from grey to red as they are pressed. Yellow arrows are the resultant force on each finger. Drag to turn the view.\n\n**Motion**: wrist position and finger joint angles.\n\nThe right wrist camera is mounted upside down. This layout turns its picture by 180° so that both hands read the same way; the file keeps the picture as recorded, and the calibration belongs to that picture.\n",
+      "fontSize": 13
+    },
+    "3D!small": {
+      "foxglovePanelTitle": "3D",
+      "topics": {
+        "/hand/left/tactile/thumb/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/left/tactile/index/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/left/tactile/middle/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/left/tactile/ring/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/left/tactile/pinky/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/left/tactile/palm/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "pressure",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/thumb/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/index/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/middle/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/ring/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/pinky/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/palm/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "pressure",
+          "pointSize": 5
+        },
+        "/foxglove_script/left_force_arrows": {
+          "visible": true
+        },
+        "/foxglove_script/right_force_arrows": {
+          "visible": true
+        }
+      },
+      "followTf": "head_tracker",
+      "fixedFrame": "world",
+      "followMode": "follow-position",
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": true,
+          "showLabel": false,
+          "axisSize": 0.05,
+          "lineWidth": 0
+        }
+      },
+      "layers": {
+        "grid1": {
+          "visible": true,
+          "layerId": "foxglove.Grid",
+          "label": "Grid",
+          "instanceId": "grid1",
+          "frameId": "world",
+          "size": 4,
+          "divisions": 16,
+          "color": "#8a94a640"
+        }
+      },
+      "cameraState": {
+        "perspective": true,
+        "distance": 1.2,
+        "phi": 55,
+        "thetaOffset": -128,
+        "targetOffset": [
+          -0.15,
+          0,
+          -0.3
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fovy": 45,
+        "near": 0.01,
+        "far": 100
+      }
+    },
+    "Image!bigwr": {
+      "foxglovePanelTitle": "Right wrist camera (turned 180°)",
+      "imageMode": {
+        "imageTopic": "/hand/right/wrist_camera/image",
+        "rotation": 180
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!bigwl": {
+      "foxglovePanelTitle": "Left wrist camera",
+      "imageMode": {
+        "imageTopic": "/hand/left/wrist_camera/image",
+        "rotation": 0
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!bighl": {
+      "foxglovePanelTitle": "Head camera, left",
+      "imageMode": {
+        "imageTopic": "/head/camera_left/image",
+        "rotation": 0
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!bighr": {
+      "foxglovePanelTitle": "Head camera, right",
+      "imageMode": {
+        "imageTopic": "/head/camera_right/image",
+        "rotation": 0
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!touchwl": {
+      "foxglovePanelTitle": "Left wrist camera",
+      "imageMode": {
+        "imageTopic": "/hand/left/wrist_camera/image",
+        "rotation": 0
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!touchwr": {
+      "foxglovePanelTitle": "Right wrist camera (turned 180°)",
+      "imageMode": {
+        "imageTopic": "/hand/right/wrist_camera/image",
+        "rotation": 180
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!heatleft": {
+      "foxglovePanelTitle": "Left hand: taxels",
+      "imageMode": {
+        "imageTopic": "/foxglove_script/left_tactile"
+      },
+      "synchronize": false
+    },
+    "Plot!fzleft": {
+      "foxglovePanelTitle": "Left hand: resultant force fz",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "left",
+      "sidebarDimension": 130,
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "minYValue": 0,
+      "paths": [
+        {
+          "value": "/foxglove_script/left_force.thumb",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_force.index",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_force.middle",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_force.ring",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_force.pinky",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Image!heatright": {
+      "foxglovePanelTitle": "Right hand: taxels",
+      "imageMode": {
+        "imageTopic": "/foxglove_script/right_tactile"
+      },
+      "synchronize": false
+    },
+    "Plot!fzright": {
+      "foxglovePanelTitle": "Right hand: resultant force fz",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "left",
+      "sidebarDimension": 130,
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "minYValue": 0,
+      "paths": [
+        {
+          "value": "/foxglove_script/right_force.thumb",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_force.index",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_force.middle",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_force.ring",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_force.pinky",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "3D!world": {
+      "foxglovePanelTitle": "3D",
+      "topics": {
+        "/hand/left/tactile/thumb/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/left/tactile/index/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/left/tactile/middle/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/left/tactile/ring/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/left/tactile/pinky/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/left/tactile/palm/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "pressure",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/thumb/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/index/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/middle/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/ring/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/pinky/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "fz",
+          "pointSize": 5
+        },
+        "/hand/right/tactile/palm/points": {
+          "visible": true,
+          "colorMode": "gradient",
+          "gradient": [
+            "#8a94a6ff",
+            "#e02020ff"
+          ],
+          "minValue": 0,
+          "maxValue": 150,
+          "pointShape": "circle",
+          "colorField": "pressure",
+          "pointSize": 5
+        },
+        "/foxglove_script/left_force_arrows": {
+          "visible": true
+        },
+        "/foxglove_script/right_force_arrows": {
+          "visible": true
+        }
+      },
+      "followTf": "head_tracker",
+      "fixedFrame": "world",
+      "followMode": "follow-position",
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": true,
+          "showLabel": false,
+          "axisSize": 0.05,
+          "lineWidth": 0
+        }
+      },
+      "layers": {
+        "grid1": {
+          "visible": true,
+          "layerId": "foxglove.Grid",
+          "label": "Grid",
+          "instanceId": "grid1",
+          "frameId": "world",
+          "size": 4,
+          "divisions": 16,
+          "color": "#8a94a640"
+        }
+      },
+      "cameraState": {
+        "perspective": true,
+        "distance": 1.2,
+        "phi": 55,
+        "thetaOffset": -128,
+        "targetOffset": [
+          -0.15,
+          0,
+          -0.3
+        ],
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "fovy": 45,
+        "near": 0.01,
+        "far": 100
+      }
+    },
+    "Image!scenehl": {
+      "foxglovePanelTitle": "Head camera, left",
+      "imageMode": {
+        "imageTopic": "/head/camera_left/image",
+        "rotation": 0
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!scenewl": {
+      "foxglovePanelTitle": "Left wrist camera",
+      "imageMode": {
+        "imageTopic": "/hand/left/wrist_camera/image",
+        "rotation": 0
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Image!scenewr": {
+      "foxglovePanelTitle": "Right wrist camera (turned 180°)",
+      "imageMode": {
+        "imageTopic": "/hand/right/wrist_camera/image",
+        "rotation": 180
+      },
+      "topics": {},
+      "synchronize": false,
+      "scene": {
+        "labelScaleFactor": 0.24,
+        "transforms": {
+          "visible": false
+        }
+      }
+    },
+    "Plot!pathleft": {
+      "foxglovePanelTitle": "Left hand: wrist position in the world (m)",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "left",
+      "sidebarDimension": 130,
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "paths": [
+        {
+          "value": "/hand/left/base_link/pose.pose.position.x",
+          "label": "x",
+          "color": "#e02020",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/hand/left/base_link/pose.pose.position.y",
+          "label": "y",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/hand/left/base_link/pose.pose.position.z",
+          "label": "z",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!jointsleft": {
+      "foxglovePanelTitle": "Left hand: finger joint angles (rad)",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "left",
+      "sidebarDimension": 190,
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "paths": [
+        {
+          "value": "/hand/left/joint_states.joints[0].position",
+          "label": "thumb_cmc_abd",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dotted"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[1].position",
+          "label": "thumb_cmc_flex",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "solid"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[2].position",
+          "label": "thumb_ip",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dashed"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[3].position",
+          "label": "index_cmc_abd",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dotted"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[4].position",
+          "label": "index_cmc_flex",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "solid"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[5].position",
+          "label": "index_ip",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dashed"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[6].position",
+          "label": "middle_cmc_abd",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dotted"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[7].position",
+          "label": "middle_cmc_flex",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "solid"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[8].position",
+          "label": "middle_ip",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dashed"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[9].position",
+          "label": "ring_cmc_abd",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dotted"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[10].position",
+          "label": "ring_cmc_flex",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "solid"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[11].position",
+          "label": "ring_ip",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dashed"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[12].position",
+          "label": "pinky_cmc_abd",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dotted"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[13].position",
+          "label": "pinky_cmc_flex",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "solid"
+        },
+        {
+          "value": "/hand/left/joint_states.joints[14].position",
+          "label": "pinky_ip",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dashed"
+        }
+      ]
+    },
+    "Plot!pathright": {
+      "foxglovePanelTitle": "Right hand: wrist position in the world (m)",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "left",
+      "sidebarDimension": 130,
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "paths": [
+        {
+          "value": "/hand/right/base_link/pose.pose.position.x",
+          "label": "x",
+          "color": "#e02020",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/hand/right/base_link/pose.pose.position.y",
+          "label": "y",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/hand/right/base_link/pose.pose.position.z",
+          "label": "z",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!jointsright": {
+      "foxglovePanelTitle": "Right hand: finger joint angles (rad)",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "left",
+      "sidebarDimension": 190,
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "paths": [
+        {
+          "value": "/hand/right/joint_states.joints[0].position",
+          "label": "thumb_cmc_abd",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dotted"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[1].position",
+          "label": "thumb_cmc_flex",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "solid"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[2].position",
+          "label": "thumb_ip",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dashed"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[3].position",
+          "label": "index_cmc_abd",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dotted"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[4].position",
+          "label": "index_cmc_flex",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "solid"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[5].position",
+          "label": "index_ip",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dashed"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[6].position",
+          "label": "middle_cmc_abd",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dotted"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[7].position",
+          "label": "middle_cmc_flex",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "solid"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[8].position",
+          "label": "middle_ip",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dashed"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[9].position",
+          "label": "ring_cmc_abd",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dotted"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[10].position",
+          "label": "ring_cmc_flex",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "solid"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[11].position",
+          "label": "ring_ip",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dashed"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[12].position",
+          "label": "pinky_cmc_abd",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dotted"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[13].position",
+          "label": "pinky_cmc_flex",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "solid"
+        },
+        {
+          "value": "/hand/right/joint_states.joints[14].position",
+          "label": "pinky_ip",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2,
+          "lineStyle": "dashed"
+        }
+      ]
+    },
+    "Tab!pages": {
+      "activeTabIdx": 0,
+      "tabs": [
+        {
+          "title": "Overview",
+          "layout": {
+            "direction": "row",
+            "first": "Markdown!guide",
+            "second": {
+              "direction": "row",
+              "first": {
+                "direction": "column",
+                "first": {
+                  "direction": "row",
+                  "first": "Image!allhl",
+                  "second": "Image!allhr",
+                  "splitPercentage": 50.0
+                },
+                "second": {
+                  "direction": "row",
+                  "first": "Image!allwl",
+                  "second": "Image!allwr",
+                  "splitPercentage": 50.0
+                },
+                "splitPercentage": 50.0
+              },
+              "second": {
+                "direction": "column",
+                "first": "3D!small",
+                "second": {
+                  "direction": "column",
+                  "first": "StateTransitions!statusright",
+                  "second": "StateTransitions!statusleft",
+                  "splitPercentage": 50.0
+                },
+                "splitPercentage": 42
+              },
+              "splitPercentage": 52
+            },
+            "splitPercentage": 17
+          }
+        },
+        {
+          "title": "Cameras",
+          "layout": {
+            "direction": "column",
+            "first": {
+              "direction": "row",
+              "first": "Image!bigwl",
+              "second": "Image!bigwr",
+              "splitPercentage": 50.0
+            },
+            "second": {
+              "direction": "row",
+              "first": "Image!bighl",
+              "second": "Image!bighr",
+              "splitPercentage": 50.0
+            },
+            "splitPercentage": 58
+          }
+        },
+        {
+          "title": "Touch",
+          "layout": {
+            "direction": "row",
+            "first": {
+              "direction": "column",
+              "first": {
+                "direction": "row",
+                "first": "Image!touchwl",
+                "second": "Image!heatleft",
+                "splitPercentage": 55
+              },
+              "second": "Plot!fzleft",
+              "splitPercentage": 58
+            },
+            "second": {
+              "direction": "column",
+              "first": {
+                "direction": "row",
+                "first": "Image!touchwr",
+                "second": "Image!heatright",
+                "splitPercentage": 55
+              },
+              "second": "Plot!fzright",
+              "splitPercentage": 58
+            },
+            "splitPercentage": 50.0
+          }
+        },
+        {
+          "title": "Touch maps",
+          "layout": {
+            "direction": "row",
+            "first": {
+              "direction": "column",
+              "first": "Image!allfzleft",
+              "second": {
+                "direction": "column",
+                "first": "Image!fxleft",
+                "second": "Image!fyleft",
+                "splitPercentage": 50.0
+              },
+              "splitPercentage": 56
+            },
+            "second": {
+              "direction": "column",
+              "first": "Image!allfzright",
+              "second": {
+                "direction": "column",
+                "first": "Image!fxright",
+                "second": "Image!fyright",
+                "splitPercentage": 50.0
+              },
+              "splitPercentage": 56
+            },
+            "splitPercentage": 50.0
+          }
+        },
+        {
+          "title": "Touch curves",
+          "layout": {
+            "direction": "row",
+            "first": {
+              "direction": "row",
+              "first": {
+                "direction": "column",
+                "first": "Plot!allfxleft",
+                "second": {
+                  "direction": "column",
+                  "first": "Plot!allfyleft",
+                  "second": "Plot!allfzleft",
+                  "splitPercentage": 50.0
+                },
+                "splitPercentage": 33.333333333333336
+              },
+              "second": {
+                "direction": "column",
+                "first": "Plot!peakleft",
+                "second": {
+                  "direction": "column",
+                  "first": "Plot!pressedleft",
+                  "second": "Plot!palmleft",
+                  "splitPercentage": 50.0
+                },
+                "splitPercentage": 33.333333333333336
+              },
+              "splitPercentage": 50.0
+            },
+            "second": {
+              "direction": "row",
+              "first": {
+                "direction": "column",
+                "first": "Plot!allfxright",
+                "second": {
+                  "direction": "column",
+                  "first": "Plot!allfyright",
+                  "second": "Plot!allfzright",
+                  "splitPercentage": 50.0
+                },
+                "splitPercentage": 33.333333333333336
+              },
+              "second": {
+                "direction": "column",
+                "first": "Plot!peakright",
+                "second": {
+                  "direction": "column",
+                  "first": "Plot!pressedright",
+                  "second": "Plot!palmright",
+                  "splitPercentage": 50.0
+                },
+                "splitPercentage": 33.333333333333336
+              },
+              "splitPercentage": 50.0
+            },
+            "splitPercentage": 50.0
+          }
+        },
+        {
+          "title": "3D",
+          "layout": {
+            "direction": "row",
+            "first": "3D!world",
+            "second": {
+              "direction": "column",
+              "first": "Image!scenehl",
+              "second": {
+                "direction": "column",
+                "first": "Image!scenewl",
+                "second": "Image!scenewr",
+                "splitPercentage": 50.0
+              },
+              "splitPercentage": 33.333333333333336
+            },
+            "splitPercentage": 66
+          }
+        },
+        {
+          "title": "Motion",
+          "layout": {
+            "direction": "row",
+            "first": {
+              "direction": "column",
+              "first": "Plot!pathleft",
+              "second": "Plot!jointsleft",
+              "splitPercentage": 40
+            },
+            "second": {
+              "direction": "column",
+              "first": "Plot!pathright",
+              "second": "Plot!jointsright",
+              "splitPercentage": 40
+            },
+            "splitPercentage": 50.0
+          }
+        }
+      ]
+    },
+    "Image!fxleft": {
+      "foxglovePanelTitle": "Left hand: fx of every finger taxel (right is positive, orange)",
+      "imageMode": {
+        "imageTopic": "/foxglove_script/left_shear_fx"
+      },
+      "synchronize": false
+    },
+    "Image!fyleft": {
+      "foxglovePanelTitle": "Left hand: fy of every finger taxel (towards the fingertip is positive, orange)",
+      "imageMode": {
+        "imageTopic": "/foxglove_script/left_shear_fy"
+      },
+      "synchronize": false
+    },
+    "Image!allfzleft": {
+      "foxglovePanelTitle": "Left hand: fz of every finger taxel, pressure of every palm taxel",
+      "imageMode": {
+        "imageTopic": "/foxglove_script/left_tactile"
+      },
+      "synchronize": false
+    },
+    "Plot!allfxleft": {
+      "foxglovePanelTitle": "Left hand: resultant force fx",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "paths": [
+        {
+          "value": "/foxglove_script/left_touch.thumb.fx",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.index.fx",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.middle.fx",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.ring.fx",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.pinky.fx",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!allfyleft": {
+      "foxglovePanelTitle": "Left hand: resultant force fy",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "paths": [
+        {
+          "value": "/foxglove_script/left_touch.thumb.fy",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.index.fy",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.middle.fy",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.ring.fy",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.pinky.fy",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!allfzleft": {
+      "foxglovePanelTitle": "Left hand: resultant force fz",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "minYValue": 0,
+      "paths": [
+        {
+          "value": "/foxglove_script/left_touch.thumb.fz",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.index.fz",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.middle.fz",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.ring.fz",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.pinky.fz",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!peakleft": {
+      "foxglovePanelTitle": "Left hand: highest reading of any taxel",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "minYValue": 0,
+      "paths": [
+        {
+          "value": "/foxglove_script/left_touch.thumb.peak",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.index.peak",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.middle.peak",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.ring.peak",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.pinky.peak",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.palm.peak",
+          "label": "Palm",
+          "color": "#8a94a6",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!pressedleft": {
+      "foxglovePanelTitle": "Left hand: number of pressed taxels",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "minYValue": 0,
+      "paths": [
+        {
+          "value": "/foxglove_script/left_touch.thumb.pressed",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.index.pressed",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.middle.pressed",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.ring.pressed",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.pinky.pressed",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/left_touch.palm.pressed",
+          "label": "Palm",
+          "color": "#8a94a6",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!palmleft": {
+      "foxglovePanelTitle": "Left hand: palm, sum of all taxels",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "minYValue": 0,
+      "paths": [
+        {
+          "value": "/foxglove_script/left_touch.palm.total",
+          "label": "Palm",
+          "color": "#8a94a6",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Image!fxright": {
+      "foxglovePanelTitle": "Right hand: fx of every finger taxel (right is positive, orange)",
+      "imageMode": {
+        "imageTopic": "/foxglove_script/right_shear_fx"
+      },
+      "synchronize": false
+    },
+    "Image!fyright": {
+      "foxglovePanelTitle": "Right hand: fy of every finger taxel (towards the fingertip is positive, orange)",
+      "imageMode": {
+        "imageTopic": "/foxglove_script/right_shear_fy"
+      },
+      "synchronize": false
+    },
+    "Image!allfzright": {
+      "foxglovePanelTitle": "Right hand: fz of every finger taxel, pressure of every palm taxel",
+      "imageMode": {
+        "imageTopic": "/foxglove_script/right_tactile"
+      },
+      "synchronize": false
+    },
+    "Plot!allfxright": {
+      "foxglovePanelTitle": "Right hand: resultant force fx",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "paths": [
+        {
+          "value": "/foxglove_script/right_touch.thumb.fx",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.index.fx",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.middle.fx",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.ring.fx",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.pinky.fx",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!allfyright": {
+      "foxglovePanelTitle": "Right hand: resultant force fy",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "paths": [
+        {
+          "value": "/foxglove_script/right_touch.thumb.fy",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.index.fy",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.middle.fy",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.ring.fy",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.pinky.fy",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!allfzright": {
+      "foxglovePanelTitle": "Right hand: resultant force fz",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "minYValue": 0,
+      "paths": [
+        {
+          "value": "/foxglove_script/right_touch.thumb.fz",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.index.fz",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.middle.fz",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.ring.fz",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.pinky.fz",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!peakright": {
+      "foxglovePanelTitle": "Right hand: highest reading of any taxel",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "minYValue": 0,
+      "paths": [
+        {
+          "value": "/foxglove_script/right_touch.thumb.peak",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.index.peak",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.middle.peak",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.ring.peak",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.pinky.peak",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.palm.peak",
+          "label": "Palm",
+          "color": "#8a94a6",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!pressedright": {
+      "foxglovePanelTitle": "Right hand: number of pressed taxels",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "minYValue": 0,
+      "paths": [
+        {
+          "value": "/foxglove_script/right_touch.thumb.pressed",
+          "label": "Thumb",
+          "color": "#e65a28",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.index.pressed",
+          "label": "Index",
+          "color": "#286ec8",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.middle.pressed",
+          "label": "Middle",
+          "color": "#28965a",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.ring.pressed",
+          "label": "Ring",
+          "color": "#a050be",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.pinky.pressed",
+          "label": "Pinky",
+          "color": "#c8a014",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        },
+        {
+          "value": "/foxglove_script/right_touch.palm.pressed",
+          "label": "Palm",
+          "color": "#8a94a6",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    },
+    "Plot!palmright": {
+      "foxglovePanelTitle": "Right hand: palm, sum of all taxels",
+      "xAxisVal": "timestamp",
+      "isSynced": true,
+      "showLegend": true,
+      "legendDisplay": "top",
+      "showPlotValuesInLegend": false,
+      "showXAxisLabels": true,
+      "showYAxisLabels": true,
+      "minYValue": 0,
+      "paths": [
+        {
+          "value": "/foxglove_script/right_touch.palm.total",
+          "label": "Palm",
+          "color": "#8a94a6",
+          "enabled": true,
+          "timestampMethod": "receiveTime",
+          "lineSize": 1.2
+        }
+      ]
+    }
+  },
+  "layout": "Tab!pages",
+  "globalVariables": {},
+  "userNodes": {
+    "left-tactile": {
+      "name": "left tactile",
+      "sourceCode": "import { Input } from \"./types.ts\";\nimport { RawImage } from \"@foxglove/schemas\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/left/tactile/thumb/points\", \"/hand/left/tactile/index/points\", \"/hand/left/tactile/middle/points\", \"/hand/left/tactile/ring/points\", \"/hand/left/tactile/pinky/points\", \"/hand/left/tactile/palm/points\"];\nexport const output = \"/foxglove_script/left_tactile\";\ntype Event = Input<\"/hand/left/tactile/thumb/points\" | \"/hand/left/tactile/index/points\" | \"/hand/left/tactile/middle/points\" | \"/hand/left/tactile/ring/points\" | \"/hand/left/tactile/pinky/points\" | \"/hand/left/tactile/palm/points\">;\n\nconst FULL = 150; // reading shown in the brightest colour\nconst CELL = 16; // pixels per taxel\nconst SHEAR = 150; // shear reading drawn as an arrow one taxel long\nconst LONGEST = 3; // taxels\n// a taxel gets an arrow when it is pressed and pushed sideways by more than this; smaller readings are noise\nconst MIN_PRESS = 30;\nconst MIN_SHEAR = 20;\nconst COLS = 41;\nconst ROWS = 29;\n// where each pad starts, in cells: the fingers side by side, the palm below\nconst PLACE: Record<string, [number, number]> = { thumb: [0, 0], index: [10, 0], middle: [18, 0], ring: [26, 0], pinky: [34, 0], palm: [7, 10] };\nconst STOPS = [[70, 78, 96], [242, 161, 0], [224, 32, 32]];\nconst latest: Record<string, Cloud> = {};\n\nexport default function script(event: Event): RawImage {\n  latest[event.topic.split(\"/\")[4]!] = event.message as unknown as Cloud;\n  const width = COLS * CELL;\n  const height = ROWS * CELL;\n  const data = new Uint8Array(width * height * 3).fill(20);\n  // a line two pixels wide\n  const line = (x0: number, y0: number, x1: number, y1: number) => {\n    const steps = Math.ceil(Math.hypot(x1 - x0, y1 - y0) * 2);\n    for (let n = 0; n <= steps; n++) {\n      const x = Math.round(x0 + ((x1 - x0) * n) / steps);\n      const y = Math.round(y0 + ((y1 - y0) * n) / steps);\n      for (const [px, py] of [[x, y], [x - 1, y], [x, y - 1], [x - 1, y - 1]] as [number, number][]) {\n        if (px >= 0 && py >= 0 && px < width && py < height) {\n          data.fill(255, 3 * (py * width + px), 3 * (py * width + px) + 3);\n        }\n      }\n    }\n  };\n  for (const [pad, cloud] of Object.entries(latest)) {\n    const [left, top] = PLACE[pad]!;\n    const row = column(cloud, \"row\");\n    const col = column(cloud, \"col\");\n    column(cloud, pad === \"palm\" ? \"pressure\" : \"fz\").forEach((value, i) => {\n      const t = Math.min(1, Math.max(0, value / FULL)) * 2;\n      const k = Math.min(1, Math.floor(t));\n      const [r, g, b] = [0, 1, 2].map((n) => STOPS[k]![n]! + (STOPS[k + 1]![n]! - STOPS[k]![n]!) * (t - k));\n      for (let y = 1; y < CELL; y++) {\n        let at = 3 * (((top + row[i]!) * CELL + y) * width + (left + col[i]!) * CELL + 1);\n        for (let x = 1; x < CELL; x++) {\n          data[at++] = r!;\n          data[at++] = g!;\n          data[at++] = b!;\n        }\n      }\n    });\n  }\n  // Arrows for the shear force, over the cells. Right is +fx, up is +fy, towards the fingertip.\n  for (const [pad, cloud] of Object.entries(latest)) {\n    if (pad === \"palm\") {\n      continue;\n    }\n    const [left, top] = PLACE[pad]!;\n    const [row, col, fx, fy, fz] = [\"row\", \"col\", \"fx\", \"fy\", \"fz\"].map((name) => column(cloud, name)) as [number[], number[], number[], number[], number[]];\n    fz.forEach((press, i) => {\n      const shear = Math.hypot(fx[i]!, fy[i]!);\n      if (press <= MIN_PRESS || shear <= MIN_SHEAR) {\n        return;\n      }\n      const length = Math.min(LONGEST, shear / SHEAR) * CELL;\n      const [ux, uy] = [fx[i]! / shear, -fy[i]! / shear];\n      const [x, y] = [(left + col[i]! + 0.5) * CELL, (top + row[i]! + 0.5) * CELL];\n      const [tx, ty] = [x + ux * length, y + uy * length];\n      const barb = Math.min(6, length * 0.6);\n      line(x, y, tx, ty);\n      line(tx, ty, tx - barb * (0.8 * ux - 0.6 * uy), ty - barb * (0.8 * uy + 0.6 * ux));\n      line(tx, ty, tx - barb * (0.8 * ux + 0.6 * uy), ty - barb * (0.8 * uy - 0.6 * ux));\n    });\n  }\n  return { timestamp: event.receiveTime, frame_id: \"\", width, height, encoding: \"rgb8\", step: width * 3, data };\n}\n"
+    },
+    "left-force": {
+      "name": "left force",
+      "sourceCode": "import { Input } from \"./types.ts\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/left/force/thumb/point\", \"/hand/left/force/index/point\", \"/hand/left/force/middle/point\", \"/hand/left/force/ring/point\", \"/hand/left/force/pinky/point\"];\nexport const output = \"/foxglove_script/left_force\";\ntype Event = Input<\"/hand/left/force/thumb/point\" | \"/hand/left/force/index/point\" | \"/hand/left/force/middle/point\" | \"/hand/left/force/ring/point\" | \"/hand/left/force/pinky/point\">;\n\ntype Forces = { thumb: number; index: number; middle: number; ring: number; pinky: number };\nconst latest: Forces = { thumb: 0, index: 0, middle: 0, ring: 0, pinky: 0 };\n\n// fz of every finger's resultant force\nexport default function script(event: Event): Forces {\n  latest[event.topic.split(\"/\")[4] as keyof Forces] = column(event.message as unknown as Cloud, \"fz\")[0] ?? 0;\n  return { ...latest };\n}\n"
+    },
+    "left-status": {
+      "name": "left status",
+      "sourceCode": "import { Input } from \"./types.ts\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/left/tactile/thumb/points\", \"/hand/left/tactile/index/points\", \"/hand/left/tactile/middle/points\", \"/hand/left/tactile/ring/points\", \"/hand/left/tactile/pinky/points\", \"/hand/left/tactile/palm/points\", \"/tf\"];\nexport const output = \"/foxglove_script/left_status\";\ntype Event = Input<\"/hand/left/tactile/thumb/points\" | \"/hand/left/tactile/index/points\" | \"/hand/left/tactile/middle/points\" | \"/hand/left/tactile/ring/points\" | \"/hand/left/tactile/pinky/points\" | \"/hand/left/tactile/palm/points\" | \"/tf\">;\n\n\nconst START = 0.5; // seconds in which a stream may still send its first message\nconst TOUCH = 5; // a reading above this counts as pressed\n\n// One state per stream: none (no messages), idle or pressed. /tf runs at a steady 200 Hz and serves as the clock.\ntype Status = { thumb_taxels: string; index_taxels: string; middle_taxels: string; ring_taxels: string; pinky_taxels: string; palm_taxels: string };\ntype Name = keyof Status;\nconst NAMES: Name[] = [\"thumb_taxels\", \"index_taxels\", \"middle_taxels\", \"ring_taxels\", \"pinky_taxels\", \"palm_taxels\"];\nconst heard: Partial<Record<Name, { at: number; pressed: boolean }>> = {};\nlet started = 0;\nlet sent = \"\";\nlet sentAt = 0;\n\nexport default function script(event: Event): Status | undefined {\n  const now = event.receiveTime.sec + event.receiveTime.nsec / 1e9;\n  started = started || now;\n  if (event.topic !== \"/tf\") {\n    const [, , , kind, pad] = event.topic.split(\"/\");\n    const name = `${pad}_${kind === \"force\" ? \"force\" : \"taxels\"}` as Name;\n    const values = column(event.message as unknown as Cloud, pad === \"palm\" ? \"pressure\" : \"fz\");\n    heard[name] = { at: now, pressed: values.some((v) => v > TOUCH) };\n  }\n  const status = {} as Status;\n  for (const name of NAMES) {\n    const last = heard[name];\n    status[name] = !last ? (now - started > START ? \"none\" : \"idle\") : last.pressed ? \"pressed\" : \"idle\";\n  }\n  const key = Object.values(status).join();\n  if (key === sent && Math.abs(now - sentAt) < 0.1) {\n    return undefined;\n  }\n  sent = key;\n  sentAt = now;\n  return status;\n}\n"
+    },
+    "right-tactile": {
+      "name": "right tactile",
+      "sourceCode": "import { Input } from \"./types.ts\";\nimport { RawImage } from \"@foxglove/schemas\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/right/tactile/thumb/points\", \"/hand/right/tactile/index/points\", \"/hand/right/tactile/middle/points\", \"/hand/right/tactile/ring/points\", \"/hand/right/tactile/pinky/points\", \"/hand/right/tactile/palm/points\"];\nexport const output = \"/foxglove_script/right_tactile\";\ntype Event = Input<\"/hand/right/tactile/thumb/points\" | \"/hand/right/tactile/index/points\" | \"/hand/right/tactile/middle/points\" | \"/hand/right/tactile/ring/points\" | \"/hand/right/tactile/pinky/points\" | \"/hand/right/tactile/palm/points\">;\n\nconst FULL = 150; // reading shown in the brightest colour\nconst CELL = 16; // pixels per taxel\nconst SHEAR = 150; // shear reading drawn as an arrow one taxel long\nconst LONGEST = 3; // taxels\n// a taxel gets an arrow when it is pressed and pushed sideways by more than this; smaller readings are noise\nconst MIN_PRESS = 30;\nconst MIN_SHEAR = 20;\nconst COLS = 41;\nconst ROWS = 29;\n// where each pad starts, in cells: the fingers side by side, the palm below\nconst PLACE: Record<string, [number, number]> = { thumb: [0, 0], index: [10, 0], middle: [18, 0], ring: [26, 0], pinky: [34, 0], palm: [7, 10] };\nconst STOPS = [[70, 78, 96], [242, 161, 0], [224, 32, 32]];\nconst latest: Record<string, Cloud> = {};\n\nexport default function script(event: Event): RawImage {\n  latest[event.topic.split(\"/\")[4]!] = event.message as unknown as Cloud;\n  const width = COLS * CELL;\n  const height = ROWS * CELL;\n  const data = new Uint8Array(width * height * 3).fill(20);\n  // a line two pixels wide\n  const line = (x0: number, y0: number, x1: number, y1: number) => {\n    const steps = Math.ceil(Math.hypot(x1 - x0, y1 - y0) * 2);\n    for (let n = 0; n <= steps; n++) {\n      const x = Math.round(x0 + ((x1 - x0) * n) / steps);\n      const y = Math.round(y0 + ((y1 - y0) * n) / steps);\n      for (const [px, py] of [[x, y], [x - 1, y], [x, y - 1], [x - 1, y - 1]] as [number, number][]) {\n        if (px >= 0 && py >= 0 && px < width && py < height) {\n          data.fill(255, 3 * (py * width + px), 3 * (py * width + px) + 3);\n        }\n      }\n    }\n  };\n  for (const [pad, cloud] of Object.entries(latest)) {\n    const [left, top] = PLACE[pad]!;\n    const row = column(cloud, \"row\");\n    const col = column(cloud, \"col\");\n    column(cloud, pad === \"palm\" ? \"pressure\" : \"fz\").forEach((value, i) => {\n      const t = Math.min(1, Math.max(0, value / FULL)) * 2;\n      const k = Math.min(1, Math.floor(t));\n      const [r, g, b] = [0, 1, 2].map((n) => STOPS[k]![n]! + (STOPS[k + 1]![n]! - STOPS[k]![n]!) * (t - k));\n      for (let y = 1; y < CELL; y++) {\n        let at = 3 * (((top + row[i]!) * CELL + y) * width + (left + col[i]!) * CELL + 1);\n        for (let x = 1; x < CELL; x++) {\n          data[at++] = r!;\n          data[at++] = g!;\n          data[at++] = b!;\n        }\n      }\n    });\n  }\n  // Arrows for the shear force, over the cells. Right is +fx, up is +fy, towards the fingertip.\n  for (const [pad, cloud] of Object.entries(latest)) {\n    if (pad === \"palm\") {\n      continue;\n    }\n    const [left, top] = PLACE[pad]!;\n    const [row, col, fx, fy, fz] = [\"row\", \"col\", \"fx\", \"fy\", \"fz\"].map((name) => column(cloud, name)) as [number[], number[], number[], number[], number[]];\n    fz.forEach((press, i) => {\n      const shear = Math.hypot(fx[i]!, fy[i]!);\n      if (press <= MIN_PRESS || shear <= MIN_SHEAR) {\n        return;\n      }\n      const length = Math.min(LONGEST, shear / SHEAR) * CELL;\n      const [ux, uy] = [fx[i]! / shear, -fy[i]! / shear];\n      const [x, y] = [(left + col[i]! + 0.5) * CELL, (top + row[i]! + 0.5) * CELL];\n      const [tx, ty] = [x + ux * length, y + uy * length];\n      const barb = Math.min(6, length * 0.6);\n      line(x, y, tx, ty);\n      line(tx, ty, tx - barb * (0.8 * ux - 0.6 * uy), ty - barb * (0.8 * uy + 0.6 * ux));\n      line(tx, ty, tx - barb * (0.8 * ux + 0.6 * uy), ty - barb * (0.8 * uy - 0.6 * ux));\n    });\n  }\n  return { timestamp: event.receiveTime, frame_id: \"\", width, height, encoding: \"rgb8\", step: width * 3, data };\n}\n"
+    },
+    "right-force": {
+      "name": "right force",
+      "sourceCode": "import { Input } from \"./types.ts\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/right/force/thumb/point\", \"/hand/right/force/index/point\", \"/hand/right/force/middle/point\", \"/hand/right/force/ring/point\", \"/hand/right/force/pinky/point\"];\nexport const output = \"/foxglove_script/right_force\";\ntype Event = Input<\"/hand/right/force/thumb/point\" | \"/hand/right/force/index/point\" | \"/hand/right/force/middle/point\" | \"/hand/right/force/ring/point\" | \"/hand/right/force/pinky/point\">;\n\ntype Forces = { thumb: number; index: number; middle: number; ring: number; pinky: number };\nconst latest: Forces = { thumb: 0, index: 0, middle: 0, ring: 0, pinky: 0 };\n\n// fz of every finger's resultant force\nexport default function script(event: Event): Forces {\n  latest[event.topic.split(\"/\")[4] as keyof Forces] = column(event.message as unknown as Cloud, \"fz\")[0] ?? 0;\n  return { ...latest };\n}\n"
+    },
+    "right-status": {
+      "name": "right status",
+      "sourceCode": "import { Input } from \"./types.ts\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/right/tactile/thumb/points\", \"/hand/right/tactile/index/points\", \"/hand/right/tactile/middle/points\", \"/hand/right/tactile/ring/points\", \"/hand/right/tactile/pinky/points\", \"/hand/right/tactile/palm/points\", \"/tf\"];\nexport const output = \"/foxglove_script/right_status\";\ntype Event = Input<\"/hand/right/tactile/thumb/points\" | \"/hand/right/tactile/index/points\" | \"/hand/right/tactile/middle/points\" | \"/hand/right/tactile/ring/points\" | \"/hand/right/tactile/pinky/points\" | \"/hand/right/tactile/palm/points\" | \"/tf\">;\n\n\nconst START = 0.5; // seconds in which a stream may still send its first message\nconst TOUCH = 5; // a reading above this counts as pressed\n\n// One state per stream: none (no messages), idle or pressed. /tf runs at a steady 200 Hz and serves as the clock.\ntype Status = { thumb_taxels: string; index_taxels: string; middle_taxels: string; ring_taxels: string; pinky_taxels: string; palm_taxels: string };\ntype Name = keyof Status;\nconst NAMES: Name[] = [\"thumb_taxels\", \"index_taxels\", \"middle_taxels\", \"ring_taxels\", \"pinky_taxels\", \"palm_taxels\"];\nconst heard: Partial<Record<Name, { at: number; pressed: boolean }>> = {};\nlet started = 0;\nlet sent = \"\";\nlet sentAt = 0;\n\nexport default function script(event: Event): Status | undefined {\n  const now = event.receiveTime.sec + event.receiveTime.nsec / 1e9;\n  started = started || now;\n  if (event.topic !== \"/tf\") {\n    const [, , , kind, pad] = event.topic.split(\"/\");\n    const name = `${pad}_${kind === \"force\" ? \"force\" : \"taxels\"}` as Name;\n    const values = column(event.message as unknown as Cloud, pad === \"palm\" ? \"pressure\" : \"fz\");\n    heard[name] = { at: now, pressed: values.some((v) => v > TOUCH) };\n  }\n  const status = {} as Status;\n  for (const name of NAMES) {\n    const last = heard[name];\n    status[name] = !last ? (now - started > START ? \"none\" : \"idle\") : last.pressed ? \"pressed\" : \"idle\";\n  }\n  const key = Object.values(status).join();\n  if (key === sent && Math.abs(now - sentAt) < 0.1) {\n    return undefined;\n  }\n  sent = key;\n  sentAt = now;\n  return status;\n}\n"
+    },
+    "left-shear-fx": {
+      "name": "left shear fx",
+      "sourceCode": "import { Input } from \"./types.ts\";\nimport { RawImage } from \"@foxglove/schemas\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/left/tactile/thumb/points\", \"/hand/left/tactile/index/points\", \"/hand/left/tactile/middle/points\", \"/hand/left/tactile/ring/points\", \"/hand/left/tactile/pinky/points\"];\nexport const output = \"/foxglove_script/left_shear_fx\";\ntype Event = Input<\"/hand/left/tactile/thumb/points\" | \"/hand/left/tactile/index/points\" | \"/hand/left/tactile/middle/points\" | \"/hand/left/tactile/ring/points\" | \"/hand/left/tactile/pinky/points\">;\n\nconst FIELD = \"fx\";\nconst FULL = 150; // reading shown in the strongest colour\nconst CELL = 16; // pixels per taxel\nconst COLS = 41;\nconst ROWS = 8;\n// where each finger pad starts, in cells\nconst PLACE: Record<string, number> = { thumb: 0, index: 10, middle: 18, ring: 26, pinky: 34 };\nconst ZERO = [70, 78, 96];\nconst PLUS = [240, 80, 40];\nconst MINUS = [40, 170, 255];\nconst latest: Record<string, Cloud> = {};\n\n// One component of the shear force of every finger taxel: orange is positive, blue is negative, grey is zero.\nexport default function script(event: Event): RawImage {\n  latest[event.topic.split(\"/\")[4]!] = event.message as unknown as Cloud;\n  const width = COLS * CELL;\n  const height = ROWS * CELL;\n  const data = new Uint8Array(width * height * 3).fill(20);\n  for (const [pad, cloud] of Object.entries(latest)) {\n    const left = PLACE[pad]!;\n    const row = column(cloud, \"row\");\n    const col = column(cloud, \"col\");\n    column(cloud, FIELD).forEach((value, i) => {\n      const t = Math.min(1, Math.abs(value) / FULL);\n      const end = value > 0 ? PLUS : MINUS;\n      const rgb = [0, 1, 2].map((n) => ZERO[n]! + (end[n]! - ZERO[n]!) * t);\n      for (let y = 1; y < CELL; y++) {\n        let at = 3 * ((row[i]! * CELL + y) * width + (left + col[i]!) * CELL + 1);\n        for (let x = 1; x < CELL; x++) {\n          data[at++] = rgb[0]!;\n          data[at++] = rgb[1]!;\n          data[at++] = rgb[2]!;\n        }\n      }\n    });\n  }\n  return { timestamp: event.receiveTime, frame_id: \"\", width, height, encoding: \"rgb8\", step: width * 3, data };\n}\n"
+    },
+    "left-shear-fy": {
+      "name": "left shear fy",
+      "sourceCode": "import { Input } from \"./types.ts\";\nimport { RawImage } from \"@foxglove/schemas\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/left/tactile/thumb/points\", \"/hand/left/tactile/index/points\", \"/hand/left/tactile/middle/points\", \"/hand/left/tactile/ring/points\", \"/hand/left/tactile/pinky/points\"];\nexport const output = \"/foxglove_script/left_shear_fy\";\ntype Event = Input<\"/hand/left/tactile/thumb/points\" | \"/hand/left/tactile/index/points\" | \"/hand/left/tactile/middle/points\" | \"/hand/left/tactile/ring/points\" | \"/hand/left/tactile/pinky/points\">;\n\nconst FIELD = \"fy\";\nconst FULL = 150; // reading shown in the strongest colour\nconst CELL = 16; // pixels per taxel\nconst COLS = 41;\nconst ROWS = 8;\n// where each finger pad starts, in cells\nconst PLACE: Record<string, number> = { thumb: 0, index: 10, middle: 18, ring: 26, pinky: 34 };\nconst ZERO = [70, 78, 96];\nconst PLUS = [240, 80, 40];\nconst MINUS = [40, 170, 255];\nconst latest: Record<string, Cloud> = {};\n\n// One component of the shear force of every finger taxel: orange is positive, blue is negative, grey is zero.\nexport default function script(event: Event): RawImage {\n  latest[event.topic.split(\"/\")[4]!] = event.message as unknown as Cloud;\n  const width = COLS * CELL;\n  const height = ROWS * CELL;\n  const data = new Uint8Array(width * height * 3).fill(20);\n  for (const [pad, cloud] of Object.entries(latest)) {\n    const left = PLACE[pad]!;\n    const row = column(cloud, \"row\");\n    const col = column(cloud, \"col\");\n    column(cloud, FIELD).forEach((value, i) => {\n      const t = Math.min(1, Math.abs(value) / FULL);\n      const end = value > 0 ? PLUS : MINUS;\n      const rgb = [0, 1, 2].map((n) => ZERO[n]! + (end[n]! - ZERO[n]!) * t);\n      for (let y = 1; y < CELL; y++) {\n        let at = 3 * ((row[i]! * CELL + y) * width + (left + col[i]!) * CELL + 1);\n        for (let x = 1; x < CELL; x++) {\n          data[at++] = rgb[0]!;\n          data[at++] = rgb[1]!;\n          data[at++] = rgb[2]!;\n        }\n      }\n    });\n  }\n  return { timestamp: event.receiveTime, frame_id: \"\", width, height, encoding: \"rgb8\", step: width * 3, data };\n}\n"
+    },
+    "left-touch": {
+      "name": "left touch",
+      "sourceCode": "import { Input } from \"./types.ts\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/left/tactile/thumb/points\", \"/hand/left/tactile/index/points\", \"/hand/left/tactile/middle/points\", \"/hand/left/tactile/ring/points\", \"/hand/left/tactile/pinky/points\", \"/hand/left/tactile/palm/points\", \"/hand/left/force/thumb/point\", \"/hand/left/force/index/point\", \"/hand/left/force/middle/point\", \"/hand/left/force/ring/point\", \"/hand/left/force/pinky/point\"];\nexport const output = \"/foxglove_script/left_touch\";\ntype Event = Input<\"/hand/left/tactile/thumb/points\" | \"/hand/left/tactile/index/points\" | \"/hand/left/tactile/middle/points\" | \"/hand/left/tactile/ring/points\" | \"/hand/left/tactile/pinky/points\" | \"/hand/left/tactile/palm/points\" | \"/hand/left/force/thumb/point\" | \"/hand/left/force/index/point\" | \"/hand/left/force/middle/point\" | \"/hand/left/force/ring/point\" | \"/hand/left/force/pinky/point\">;\n\nconst TOUCH = 5; // a reading above this counts as pressed\n\ntype Finger = { fx: number; fy: number; fz: number; peak: number; pressed: number };\ntype Palm = { total: number; peak: number; pressed: number };\ntype Values = { thumb: Finger; index: Finger; middle: Finger; ring: Finger; pinky: Finger; palm: Palm };\nconst finger = (): Finger => ({ fx: 0, fy: 0, fz: 0, peak: 0, pressed: 0 });\nconst latest: Values = { thumb: finger(), index: finger(), middle: finger(), ring: finger(), pinky: finger(), palm: { total: 0, peak: 0, pressed: 0 } };\n\n// fx, fy, fz: a finger's resultant force. peak: the highest fz or pressure of any taxel. pressed: how many taxels are\n// pressed. total: the sum of the palm's taxels.\nexport default function script(event: Event): Values {\n  const [, , , kind, pad] = event.topic.split(\"/\");\n  const cloud = event.message as unknown as Cloud;\n  if (kind === \"force\") {\n    const to = latest[pad as \"thumb\"];\n    to.fx = column(cloud, \"fx\")[0] ?? 0;\n    to.fy = column(cloud, \"fy\")[0] ?? 0;\n    to.fz = column(cloud, \"fz\")[0] ?? 0;\n  } else {\n    const values = column(cloud, pad === \"palm\" ? \"pressure\" : \"fz\");\n    const to = latest[pad as keyof Values];\n    to.peak = values.reduce((a, b) => Math.max(a, b), 0);\n    to.pressed = values.filter((v) => v > TOUCH).length;\n    if (pad === \"palm\") {\n      latest.palm.total = values.reduce((a, b) => a + b, 0);\n    }\n  }\n  return {\n    thumb: { ...latest.thumb }, index: { ...latest.index }, middle: { ...latest.middle },\n    ring: { ...latest.ring }, pinky: { ...latest.pinky }, palm: { ...latest.palm },\n  };\n}\n"
+    },
+    "left-force-arrows": {
+      "name": "left force arrows",
+      "sourceCode": "import { Input } from \"./types.ts\";\nimport { ArrowPrimitive, SceneUpdate } from \"@foxglove/schemas\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/left/force/thumb/point\", \"/hand/left/force/index/point\", \"/hand/left/force/middle/point\", \"/hand/left/force/ring/point\", \"/hand/left/force/pinky/point\"];\nexport const output = \"/foxglove_script/left_force_arrows\";\ntype Event = Input<\"/hand/left/force/thumb/point\" | \"/hand/left/force/index/point\" | \"/hand/left/force/middle/point\" | \"/hand/left/force/ring/point\" | \"/hand/left/force/pinky/point\">;\n\nconst LENGTH = 0.1 / 150; // metres of arrow per unit of force\nconst SMALLEST = 5; // no arrow below this\n\n// The resultant force on each finger as an arrow from the centre of its pad, in the frame of the hand.\nexport default function script(event: Event): SceneUpdate {\n  const pad = event.topic.split(\"/\")[4]!;\n  const cloud = event.message as unknown as Cloud & { frame_id: string };\n  const [x, y, z, qx, qy, qz, qw, fx, fy, fz] = [\"x\", \"y\", \"z\", \"qx\", \"qy\", \"qz\", \"qw\", \"fx\", \"fy\", \"fz\"].map((n) => column(cloud, n)[0] ?? 0) as\n    [number, number, number, number, number, number, number, number, number, number];\n  // fz is positive when pressed and acts along -z of the pad\n  const v = [fx, fy, -fz] as [number, number, number];\n  const t = [2 * (qy * v[2] - qz * v[1]), 2 * (qz * v[0] - qx * v[2]), 2 * (qx * v[1] - qy * v[0])] as [number, number, number];\n  const f = [v[0] + qw * t[0] + qy * t[2] - qz * t[1], v[1] + qw * t[1] + qz * t[0] - qx * t[2], v[2] + qw * t[2] + qx * t[1] - qy * t[0]] as [number, number, number];\n  const size = Math.hypot(f[0], f[1], f[2]);\n  const arrows: ArrowPrimitive[] = [];\n  if (size >= SMALLEST) {\n    // the rotation that takes +x, the direction of an arrow, to the force\n    const [dx, dy, dz] = [f[0] / size, f[1] / size, f[2] / size];\n    const w = 1 + dx;\n    const n = Math.hypot(w, dy, dz);\n    const orientation = w < 1e-6 ? { x: 0, y: 0, z: 1, w: 0 } : { x: 0, y: -dz / n, z: dy / n, w: w / n };\n    arrows.push({\n      pose: { position: { x, y, z }, orientation },\n      shaft_length: size * LENGTH, shaft_diameter: 0.004, head_length: 0.012, head_diameter: 0.01,\n      color: { r: 1, g: 0.75, b: 0.1, a: 1 },\n    });\n  }\n  return {\n    deletions: [],\n    entities: [{\n      timestamp: event.receiveTime, frame_id: cloud.frame_id, id: `force ${event.topic}`, lifetime: { sec: 0, nsec: 0 }, frame_locked: true,\n      metadata: [], arrows, cubes: [], spheres: [], cylinders: [], lines: [], triangles: [], texts: [], models: [],\n    }],\n  };\n}\n"
+    },
+    "right-shear-fx": {
+      "name": "right shear fx",
+      "sourceCode": "import { Input } from \"./types.ts\";\nimport { RawImage } from \"@foxglove/schemas\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/right/tactile/thumb/points\", \"/hand/right/tactile/index/points\", \"/hand/right/tactile/middle/points\", \"/hand/right/tactile/ring/points\", \"/hand/right/tactile/pinky/points\"];\nexport const output = \"/foxglove_script/right_shear_fx\";\ntype Event = Input<\"/hand/right/tactile/thumb/points\" | \"/hand/right/tactile/index/points\" | \"/hand/right/tactile/middle/points\" | \"/hand/right/tactile/ring/points\" | \"/hand/right/tactile/pinky/points\">;\n\nconst FIELD = \"fx\";\nconst FULL = 150; // reading shown in the strongest colour\nconst CELL = 16; // pixels per taxel\nconst COLS = 41;\nconst ROWS = 8;\n// where each finger pad starts, in cells\nconst PLACE: Record<string, number> = { thumb: 0, index: 10, middle: 18, ring: 26, pinky: 34 };\nconst ZERO = [70, 78, 96];\nconst PLUS = [240, 80, 40];\nconst MINUS = [40, 170, 255];\nconst latest: Record<string, Cloud> = {};\n\n// One component of the shear force of every finger taxel: orange is positive, blue is negative, grey is zero.\nexport default function script(event: Event): RawImage {\n  latest[event.topic.split(\"/\")[4]!] = event.message as unknown as Cloud;\n  const width = COLS * CELL;\n  const height = ROWS * CELL;\n  const data = new Uint8Array(width * height * 3).fill(20);\n  for (const [pad, cloud] of Object.entries(latest)) {\n    const left = PLACE[pad]!;\n    const row = column(cloud, \"row\");\n    const col = column(cloud, \"col\");\n    column(cloud, FIELD).forEach((value, i) => {\n      const t = Math.min(1, Math.abs(value) / FULL);\n      const end = value > 0 ? PLUS : MINUS;\n      const rgb = [0, 1, 2].map((n) => ZERO[n]! + (end[n]! - ZERO[n]!) * t);\n      for (let y = 1; y < CELL; y++) {\n        let at = 3 * ((row[i]! * CELL + y) * width + (left + col[i]!) * CELL + 1);\n        for (let x = 1; x < CELL; x++) {\n          data[at++] = rgb[0]!;\n          data[at++] = rgb[1]!;\n          data[at++] = rgb[2]!;\n        }\n      }\n    });\n  }\n  return { timestamp: event.receiveTime, frame_id: \"\", width, height, encoding: \"rgb8\", step: width * 3, data };\n}\n"
+    },
+    "right-shear-fy": {
+      "name": "right shear fy",
+      "sourceCode": "import { Input } from \"./types.ts\";\nimport { RawImage } from \"@foxglove/schemas\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/right/tactile/thumb/points\", \"/hand/right/tactile/index/points\", \"/hand/right/tactile/middle/points\", \"/hand/right/tactile/ring/points\", \"/hand/right/tactile/pinky/points\"];\nexport const output = \"/foxglove_script/right_shear_fy\";\ntype Event = Input<\"/hand/right/tactile/thumb/points\" | \"/hand/right/tactile/index/points\" | \"/hand/right/tactile/middle/points\" | \"/hand/right/tactile/ring/points\" | \"/hand/right/tactile/pinky/points\">;\n\nconst FIELD = \"fy\";\nconst FULL = 150; // reading shown in the strongest colour\nconst CELL = 16; // pixels per taxel\nconst COLS = 41;\nconst ROWS = 8;\n// where each finger pad starts, in cells\nconst PLACE: Record<string, number> = { thumb: 0, index: 10, middle: 18, ring: 26, pinky: 34 };\nconst ZERO = [70, 78, 96];\nconst PLUS = [240, 80, 40];\nconst MINUS = [40, 170, 255];\nconst latest: Record<string, Cloud> = {};\n\n// One component of the shear force of every finger taxel: orange is positive, blue is negative, grey is zero.\nexport default function script(event: Event): RawImage {\n  latest[event.topic.split(\"/\")[4]!] = event.message as unknown as Cloud;\n  const width = COLS * CELL;\n  const height = ROWS * CELL;\n  const data = new Uint8Array(width * height * 3).fill(20);\n  for (const [pad, cloud] of Object.entries(latest)) {\n    const left = PLACE[pad]!;\n    const row = column(cloud, \"row\");\n    const col = column(cloud, \"col\");\n    column(cloud, FIELD).forEach((value, i) => {\n      const t = Math.min(1, Math.abs(value) / FULL);\n      const end = value > 0 ? PLUS : MINUS;\n      const rgb = [0, 1, 2].map((n) => ZERO[n]! + (end[n]! - ZERO[n]!) * t);\n      for (let y = 1; y < CELL; y++) {\n        let at = 3 * ((row[i]! * CELL + y) * width + (left + col[i]!) * CELL + 1);\n        for (let x = 1; x < CELL; x++) {\n          data[at++] = rgb[0]!;\n          data[at++] = rgb[1]!;\n          data[at++] = rgb[2]!;\n        }\n      }\n    });\n  }\n  return { timestamp: event.receiveTime, frame_id: \"\", width, height, encoding: \"rgb8\", step: width * 3, data };\n}\n"
+    },
+    "right-touch": {
+      "name": "right touch",
+      "sourceCode": "import { Input } from \"./types.ts\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/right/tactile/thumb/points\", \"/hand/right/tactile/index/points\", \"/hand/right/tactile/middle/points\", \"/hand/right/tactile/ring/points\", \"/hand/right/tactile/pinky/points\", \"/hand/right/tactile/palm/points\", \"/hand/right/force/thumb/point\", \"/hand/right/force/index/point\", \"/hand/right/force/middle/point\", \"/hand/right/force/ring/point\", \"/hand/right/force/pinky/point\"];\nexport const output = \"/foxglove_script/right_touch\";\ntype Event = Input<\"/hand/right/tactile/thumb/points\" | \"/hand/right/tactile/index/points\" | \"/hand/right/tactile/middle/points\" | \"/hand/right/tactile/ring/points\" | \"/hand/right/tactile/pinky/points\" | \"/hand/right/tactile/palm/points\" | \"/hand/right/force/thumb/point\" | \"/hand/right/force/index/point\" | \"/hand/right/force/middle/point\" | \"/hand/right/force/ring/point\" | \"/hand/right/force/pinky/point\">;\n\nconst TOUCH = 5; // a reading above this counts as pressed\n\ntype Finger = { fx: number; fy: number; fz: number; peak: number; pressed: number };\ntype Palm = { total: number; peak: number; pressed: number };\ntype Values = { thumb: Finger; index: Finger; middle: Finger; ring: Finger; pinky: Finger; palm: Palm };\nconst finger = (): Finger => ({ fx: 0, fy: 0, fz: 0, peak: 0, pressed: 0 });\nconst latest: Values = { thumb: finger(), index: finger(), middle: finger(), ring: finger(), pinky: finger(), palm: { total: 0, peak: 0, pressed: 0 } };\n\n// fx, fy, fz: a finger's resultant force. peak: the highest fz or pressure of any taxel. pressed: how many taxels are\n// pressed. total: the sum of the palm's taxels.\nexport default function script(event: Event): Values {\n  const [, , , kind, pad] = event.topic.split(\"/\");\n  const cloud = event.message as unknown as Cloud;\n  if (kind === \"force\") {\n    const to = latest[pad as \"thumb\"];\n    to.fx = column(cloud, \"fx\")[0] ?? 0;\n    to.fy = column(cloud, \"fy\")[0] ?? 0;\n    to.fz = column(cloud, \"fz\")[0] ?? 0;\n  } else {\n    const values = column(cloud, pad === \"palm\" ? \"pressure\" : \"fz\");\n    const to = latest[pad as keyof Values];\n    to.peak = values.reduce((a, b) => Math.max(a, b), 0);\n    to.pressed = values.filter((v) => v > TOUCH).length;\n    if (pad === \"palm\") {\n      latest.palm.total = values.reduce((a, b) => a + b, 0);\n    }\n  }\n  return {\n    thumb: { ...latest.thumb }, index: { ...latest.index }, middle: { ...latest.middle },\n    ring: { ...latest.ring }, pinky: { ...latest.pinky }, palm: { ...latest.palm },\n  };\n}\n"
+    },
+    "right-force-arrows": {
+      "name": "right force arrows",
+      "sourceCode": "import { Input } from \"./types.ts\";\nimport { ArrowPrimitive, SceneUpdate } from \"@foxglove/schemas\";\n\ntype Cloud = { point_stride: number; fields: { name: string; offset: number; type: number }[]; data: Uint8Array };\n\n// One field of every point. Types: 1 uint8, 3 uint16, 7 float32.\nfunction column(cloud: Cloud, name: string): number[] {\n  const field = cloud.fields.find((f) => f.name === name);\n  if (!field) {\n    return [];\n  }\n  const view = new DataView(cloud.data.buffer, cloud.data.byteOffset, cloud.data.byteLength);\n  const out: number[] = [];\n  for (let at = field.offset; at < cloud.data.byteLength; at += cloud.point_stride) {\n    out.push(field.type === 7 ? view.getFloat32(at, true) : field.type === 3 ? view.getUint16(at, true) : view.getUint8(at));\n  }\n  return out;\n}\n\nexport const inputs = [\"/hand/right/force/thumb/point\", \"/hand/right/force/index/point\", \"/hand/right/force/middle/point\", \"/hand/right/force/ring/point\", \"/hand/right/force/pinky/point\"];\nexport const output = \"/foxglove_script/right_force_arrows\";\ntype Event = Input<\"/hand/right/force/thumb/point\" | \"/hand/right/force/index/point\" | \"/hand/right/force/middle/point\" | \"/hand/right/force/ring/point\" | \"/hand/right/force/pinky/point\">;\n\nconst LENGTH = 0.1 / 150; // metres of arrow per unit of force\nconst SMALLEST = 5; // no arrow below this\n\n// The resultant force on each finger as an arrow from the centre of its pad, in the frame of the hand.\nexport default function script(event: Event): SceneUpdate {\n  const pad = event.topic.split(\"/\")[4]!;\n  const cloud = event.message as unknown as Cloud & { frame_id: string };\n  const [x, y, z, qx, qy, qz, qw, fx, fy, fz] = [\"x\", \"y\", \"z\", \"qx\", \"qy\", \"qz\", \"qw\", \"fx\", \"fy\", \"fz\"].map((n) => column(cloud, n)[0] ?? 0) as\n    [number, number, number, number, number, number, number, number, number, number];\n  // fz is positive when pressed and acts along -z of the pad\n  const v = [fx, fy, -fz] as [number, number, number];\n  const t = [2 * (qy * v[2] - qz * v[1]), 2 * (qz * v[0] - qx * v[2]), 2 * (qx * v[1] - qy * v[0])] as [number, number, number];\n  const f = [v[0] + qw * t[0] + qy * t[2] - qz * t[1], v[1] + qw * t[1] + qz * t[0] - qx * t[2], v[2] + qw * t[2] + qx * t[1] - qy * t[0]] as [number, number, number];\n  const size = Math.hypot(f[0], f[1], f[2]);\n  const arrows: ArrowPrimitive[] = [];\n  if (size >= SMALLEST) {\n    // the rotation that takes +x, the direction of an arrow, to the force\n    const [dx, dy, dz] = [f[0] / size, f[1] / size, f[2] / size];\n    const w = 1 + dx;\n    const n = Math.hypot(w, dy, dz);\n    const orientation = w < 1e-6 ? { x: 0, y: 0, z: 1, w: 0 } : { x: 0, y: -dz / n, z: dy / n, w: w / n };\n    arrows.push({\n      pose: { position: { x, y, z }, orientation },\n      shaft_length: size * LENGTH, shaft_diameter: 0.004, head_length: 0.012, head_diameter: 0.01,\n      color: { r: 1, g: 0.75, b: 0.1, a: 1 },\n    });\n  }\n  return {\n    deletions: [],\n    entities: [{\n      timestamp: event.receiveTime, frame_id: cloud.frame_id, id: `force ${event.topic}`, lifetime: { sec: 0, nsec: 0 }, frame_locked: true,\n      metadata: [], arrows, cubes: [], spheres: [], cylinders: [], lines: [], triangles: [], texts: [], models: [],\n    }],\n  };\n}\n"
+    }
+  },
+  "playbackConfig": {
+    "speed": 1
+  }
+}
